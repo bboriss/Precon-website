@@ -48,22 +48,22 @@ const LOGOS: LogoItem[] = [
     filter: GRAY_FILTER,
     opacity: GRAY_OPACITY
   },
-  {
-    src: "/clients/PREFAB-ING.png",
-    alt: "PREFAB-ING",
-    crop: {
-      naturalW: 2048,
-      naturalH: 1152,
-      x: 479,
-      y: 228,
-      w: 1090,
-      h: 696,
-      desktopH: 84,
-      mobileH: 56
-    },
-    filter: GRAY_FILTER,
-    opacity: GRAY_OPACITY
-  },
+  // {
+  //   src: "/clients/PREFAB-ING.png",
+  //   alt: "PREFAB-ING",
+  //   crop: {
+  //     naturalW: 2048,
+  //     naturalH: 1152,
+  //     x: 479,
+  //     y: 228,
+  //     w: 1090,
+  //     h: 696,
+  //     desktopH: 84,
+  //     mobileH: 56
+  //   },
+  //   filter: GRAY_FILTER,
+  //   opacity: GRAY_OPACITY
+  // },
   {
     src: "/clients/United%20green%20energy.png",
     alt: "United Green Energy",
