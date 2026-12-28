@@ -65,11 +65,13 @@ export async function POST(req: Request) {
     });
 
     if (error) {
+      console.error("[api/contact] Resend greška:", error);
       return NextResponse.json({ error }, { status: 400 });
     }
 
     return NextResponse.json({ data });
   } catch (error) {
+    console.error("[api/contact] greška pri slanju:", error);
     return NextResponse.json({ error }, { status: 500 });
   }
 }
