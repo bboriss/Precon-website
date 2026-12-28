@@ -243,6 +243,7 @@ function onProp(k){
 
 // ---------- navigacija: header, bočni meni, na vrh ----------
 let lastY=scrollY,navHidden=false;
+const MQM=matchMedia('(max-width: 1060px)');
 function navMode(){if(O.nav===0){$('.nav').classList.remove('up');$('#rail2').classList.remove('on');navHidden=false}}
 function onScroll(){
   const y=scrollY,down=y>lastY+2,up=y<lastY-2;
@@ -250,6 +251,11 @@ function onScroll(){
     if(down&&y>innerHeight*.6&&!navHidden){navHidden=true;$('.nav').classList.add('up');$('#rail2').classList.add('on');$('#lang').classList.remove('open')}
     if((up||y<innerHeight*.4)&&navHidden){navHidden=false;$('.nav').classList.remove('up');$('#rail2').classList.remove('on')}
   }
+  // telefon i tablet: header se skloni pri skrolu na dole, vrati se pri skrolu na gore
+  if(O.nav!==1&&MQM.matches&&!document.documentElement.classList.contains('mm-open')){
+    if(down&&y>140&&!navHidden){navHidden=true;$('.nav').classList.add('up');$('#lang').classList.remove('open')}
+    if((up||y<80)&&navHidden){navHidden=false;$('.nav').classList.remove('up')}
+  }else if(O.nav!==1&&navHidden){navHidden=false;$('.nav').classList.remove('up')}
   $('#totop').classList.toggle('on',y>innerHeight*1.2);
   if(y!==lastY)lastY=y;
 }
