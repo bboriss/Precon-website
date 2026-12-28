@@ -80,9 +80,9 @@ function render(){
   $$('[data-ph]').forEach(el=>el.placeholder=get(t,el.dataset.ph)||'');
   $('#lang-cur').textContent=L.toUpperCase();
   $('#lang-btn').setAttribute('aria-label',t.ui.language);
-  $('#lang-list').innerHTML=LANGS.map(([c,n])=>`<li><a href="/${c}" hreflang="${c}" lang="${c}" aria-current="${c===L}">${n}<span>${c.toUpperCase()}</span></a></li>`).join('');
+  $('#lang-list').innerHTML=LANGS.map(([c,n])=>`<li><a href="/${c}" hreflang="${c}" data-l="${c}" lang="${c}" aria-current="${c===L}">${n}</a></li>`).join('');
   $('#h1').innerHTML=t.hero.title.split(' ').map((w,i)=>`<span class="w"><span style="animation-delay:${.08*i+.1}s">${esc(w)}</span></span>`).join(' ');
-  $('#ft-langs').innerHTML=LANGS.map(([c,n])=>`<li><a href="/${c}" hreflang="${c}" lang="${c}">${n}</a></li>`).join('');
+  $('#ft-langs').innerHTML=LANGS.map(([c,n])=>`<li><a href="/${c}" hreflang="${c}" data-l="${c}" lang="${c}">${n}</a></li>`).join('');
   $('#stats').innerHTML=STATS.map((s,i)=>`<div><b><em class="cnt" data-v="${s[0]}" style="font-style:normal">${fmt(s[0])}</em>+${s[1]?`<small>${s[1]}</small>`:''}</b><span>${esc(t.stats[i])}</span></div>`).join('');
   renderExp();
   $('#tabs').innerHTML=t.services.items.map((it,i)=>`<button role="tab" id="tab${i}" aria-selected="${i===tab}" aria-controls="sheet" data-tab="${i}">${esc(it.title)}</button>`).join('');

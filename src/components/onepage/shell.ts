@@ -3,7 +3,7 @@
 export const SHELL = `
 
 <div class="intro" id="intro" aria-hidden="true"><div>
-  <svg class="imk" width="112" height="128" viewBox="70 40 156 178"><polygon class="k3" pathLength="1" points="219,65 197,60 197,134 149,136 148,213 220,193"/><polygon class="k2" pathLength="1" points="149,47 149,123 184,123 184,56"/><polygon class="k1" pathLength="1" points="148,46 76,66 76,193 100,199 101,123 148,123"/><polygon class="k1" pathLength="1" points="112,135 112,202 148,212 148,135"/></svg>
+  <svg class="imk" width="128" height="112" viewBox="-2 -2 232 204"><polygon class="k3" pathLength="1" points="167.0,94.7 113.6,81.8 44.7,97.2 44.6,183.5 59.7,180.2 59.8,107.0 113.8,95.0 140.0,101.0"/><polygon class="k3" pathLength="1" points="181.6,16.2 168.7,19.2 168.7,95.1 141.4,101.4 182.0,110.6"/><polygon class="k2" pathLength="1" points="227.4,26.5 182.4,16.2 182.3,111.1 114.1,95.6 114.0,199.5 227.4,173.4"/><polygon class="k2" pathLength="1" points="114.1,0.5 114.1,81.4 168.4,94.6 168.4,12.9"/><polygon class="k1" pathLength="1" points="113.7,95.6 60.1,107.4 60.1,187.2 113.7,199.5"/><polygon class="k1" pathLength="1" points="113.7,0.5 0.4,26.5 0.3,173.4 44.2,183.5 44.2,97.0 113.7,81.4"/></svg>
   <img class="iwm" src="/redesign/wordmark.png" alt="" width="383" height="72"></div></div>
 <canvas class="glow" id="glow" aria-hidden="true"></canvas>
 <div class="xh" id="xh" aria-hidden="true"><i></i><i></i><b></b><small id="xh-t"></small></div>
