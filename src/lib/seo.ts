@@ -95,7 +95,7 @@ export const seoByLocale: Record<Locale, LocaleSeo> = {
     ogLocale: "sr_RS",
     pages: {
       home: {
-        title: "PRECON Design | Projektovanje konstrukcija, BIM i detaljisanje armature",
+        title: "PRECON Design | Projektovanje konstrukcija, armatura i BIM",
         description:
           "PRECON Design pruža usluge projektovanja konstrukcija, detaljisanja armature i BIM podrške za prefabrikovane betonske, armiranobetonske i čelične konstrukcije.",
         keywords: [
