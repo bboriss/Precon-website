@@ -127,7 +127,7 @@ function renderProc(){
   else w.innerHTML='<ol class="hsteps" id="steps"><span class="hl" aria-hidden="true"></span><span class="hf" aria-hidden="true"></span>'+items.map((it,i)=>`<li><span class="d">${i+1}</span><h3>${esc(it.title)}</h3><p>${esc(it.body)}</p></li>`).join('')+'</ol>';
 }
 function renderLogos(){
-  [[$('#lg-p'),PARTNERS,30],[$('#lg-s'),softList(),22]].forEach(([el,list,d])=>{el.className='lgm';const li=list.map(logoLI).join('');el.innerHTML=`<div class="mq" style="--d:${d}s"><ul>${li}</ul><ul aria-hidden="true">${li}</ul></div>`});
+  [[$('#lg-p'),PARTNERS,30],[$('#lg-s'),softList(),30]].forEach(([el,list,d])=>{el.className='lgm';const li=list.map(logoLI).join('');el.innerHTML=`<div class="mq" style="--d:${d}s"><ul>${li}</ul><ul aria-hidden="true">${li}</ul></div>`});
 }
 function renderRail(){const t=T[L];$('#rail2').innerHTML=SECS.slice(1,6).map(id=>`<a href="#${id}" data-sec="${id}"><span>${esc(id==='partners'?t.partners:t.nav[id])}</span><i></i></a>`).join('')}
 
