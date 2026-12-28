@@ -193,5 +193,238 @@
     "errorTitle": "Something went wrong",
     "errorDefault": "Your message could not be sent right now. Please try again.",
     "backToForm": "Back to form"
+  },
+  "onepage": {
+    "nav": {
+      "about": "About us",
+      "expertise": "Expertise",
+      "services": "Services",
+      "process": "How we work",
+      "partners": "Our partners",
+      "contact": "Contact"
+    },
+    "hero": {
+      "eyebrow": "PRECON Design, structural engineering and BIM from Niš",
+      "title": "Your partner in construction",
+      "subtitle": "Let's build together",
+      "inquiry": "Send an inquiry",
+      "seeServices": "See our services",
+      "scroll": "Scroll"
+    },
+    "stages": [
+      "Foundations",
+      "Columns and beams",
+      "Slab and reinforcement"
+    ],
+    "stats": [
+      "Successful projects",
+      "Reinforcement detailing (m²)",
+      "Satisfied clients"
+    ],
+    "about": {
+      "title": "About us",
+      "p1": "PRECON Design is an engineering firm based in Niš (Serbia), focused on structural design, reinforcement detailing and BIM support for international partners.",
+      "p2": "Geographically, we are well positioned to collaborate with European teams — fast communication, clear standards and clean documentation throughout the project lifecycle.",
+      "p3": "Niš is a university city with a strong engineering base and a steady inflow of young talent, enabling stable team growth and reliable delivery even on tight schedules."
+    },
+    "mapAlt": "Map of Europe showing Niš, Serbia",
+    "expertise": {
+      "title": "Expertise",
+      "lead": "Structural design, calculations and BIM support — from concept to delivery, focused on clarity, speed and coordination.",
+      "items": [
+        {
+          "title": "Precast concrete structures",
+          "body": "Design of precast elements (walls, slabs, beams, columns) with BIM coordination and detailing of reinforcement, connections and erection. Focus: producibility, tolerances and fast assembly."
+        },
+        {
+          "title": "Reinforced concrete structures",
+          "body": "RC structural design with clear calculations, rational detailing and reliable documentation. Section and reinforcement optimization with coordination across disciplines."
+        },
+        {
+          "title": "Steel structures",
+          "body": "Steel framing and connection detailing, solution variants and interdisciplinary coordination. Focus: precise details, constructability and efficient fabrication."
+        },
+        {
+          "title": "Custom software solutions",
+          "body": "Automation and tooling for engineering workflows: AutoLISP for AutoCAD productivity, C#/.NET plugins and utilities, and JavaScript (Node.js + web) for dashboards, calculators and file-processing pipelines."
+        }
+      ]
+    },
+    "services": {
+      "title": "Services",
+      "lead": "We provide structural engineering, detailing and BIM support for precast concrete, reinforced concrete and steel structures — with a focus on clarity, coordination and production-ready documentation.",
+      "items": [
+        {
+          "title": "Precast concrete structures",
+          "lead": "Support throughout the full development process of a precast system — from concept and coordination to modeling, detailing and production-ready documentation.",
+          "p1": "We work on the design and development of walls, slabs, beams, columns and other prefabricated elements, with particular attention to manufacturability, tolerances, transport and erection logic.",
+          "p2": "The goal is not only to deliver a structural solution, but to prepare clear, coordinated and practical documentation that fits real production and project workflows."
+        },
+        {
+          "title": "Reinforced concrete structures",
+          "lead": "Development of reinforced concrete systems with a focus on structural logic, reinforcement detailing, multidisciplinary coordination and dependable technical documentation.",
+          "p1": "Our work includes structural analysis, technical development, reinforcement planning and coordination with architecture and MEP disciplines throughout different project stages.",
+          "p2": "We aim to produce documentation that is technically consistent, easy to follow and aligned with practical execution requirements on site."
+        },
+        {
+          "title": "Steel structures",
+          "lead": "Development of steel systems from structural concept and coordination to connection detailing, fabrication documentation and support during execution.",
+          "p1": "We work on steel frames, secondary members, connection logic and technical documentation with a strong focus on precision, constructability and fabrication efficiency.",
+          "p2": "The result is a coordinated and practical package that supports both design development and downstream production processes."
+        }
+      ]
+    },
+    "process": {
+      "title": "How we work",
+      "lead": "Our workflow is built around clear technical communication, strong coordination and documentation that is useful both for the design team and for production.",
+      "items": [
+        {
+          "title": "Concept and coordination",
+          "body": "At an early stage, we analyze the system, geometry and project constraints in order to establish a clear and efficient development path."
+        },
+        {
+          "title": "Modeling and development",
+          "body": "We develop the structure through BIM and technical detailing, with a focus on consistency across elements, details and delivery phases."
+        },
+        {
+          "title": "Documentation for execution",
+          "body": "We prepare drawings and technical documentation that are clear, practical and aligned with real production and construction needs."
+        },
+        {
+          "title": "BIM coordination",
+          "body": "We align the structure with architecture, MEP disciplines and project phases so the development stays stable and easy to coordinate."
+        },
+        {
+          "title": "Automation and tools",
+          "body": "We use internal tools and standardized workflows for faster delivery, fewer manual errors and better control over documentation."
+        },
+        {
+          "title": "Efficient delivery",
+          "body": "The focus is on clear, usable and production-oriented deliverables that support the next steps of the project."
+        }
+      ]
+    },
+    "software": {
+      "title": "Software we use",
+      "lead": "We rely on proven tools for modeling, coordination, technical development and internal process automation."
+    },
+    "partners": "Our partners",
+    "contact": {
+      "title": "Do you have a project or inquiry?",
+      "body": "If you need a partner for structural engineering, BIM coordination or production-ready documentation, get in touch with us.",
+      "button": "Contact us",
+      "help": "We usually reply within 1–2 business days.",
+      "details": {
+        "title": "Contact details",
+        "phone": "Phone",
+        "email": "Email",
+        "office": "Address",
+        "phoneValue": "+381 63 469 538",
+        "emailValue": "info@precondesign.rs",
+        "officeValue": "Blagoja Parovica 1b, Niš, Serbia"
+      }
+    },
+    "footer": {
+      "tagline": "Structural design, technical documentation and BIM models — clear, fast and coordinated.",
+      "rights": "All rights reserved.",
+      "languages": "Languages",
+      "nav": "Navigation"
+    },
+    "ui": {
+      "prev": "Previous",
+      "next": "Next",
+      "close": "Close",
+      "open": "Open drawing",
+      "drawings": "drawings",
+      "proto": "This is a prototype, so the message is not sent yet. On the real site the form sends an email as before. Until then, write to info@precondesign.rs.",
+      "language": "Language",
+      "fab": "Let's work together",
+      "more": "Service details"
+    },
+    "map": {
+      "fromNis": "from Niš to the capital",
+      "hint": "Hover over a country to see how far it is from Niš.",
+      "hintTouch": "Tap a country to see how far it is from Niš."
+    },
+    "form": {
+      "title": "Contact",
+      "help": "We usually reply within 1–2 business days.",
+      "close": "Close",
+      "tabs": {
+        "work": "Let’s work together",
+        "career": "Want to be part of PRECON?"
+      },
+      "send": "Send",
+      "note": "By sending this form, you agree that we may contact you by email.",
+      "work": {
+        "fullName": "Full name",
+        "fullNamePh": "Your full name",
+        "email": "Email",
+        "emailPh": "name@company.com",
+        "message": "Message",
+        "messagePh": "Tell us about your project, timeline and expected scope…"
+      },
+      "career": {
+        "fullName": "Full name",
+        "fullNamePh": "Your full name",
+        "email": "Email",
+        "emailPh": "name@email.com",
+        "letter": "Motivation letter",
+        "letterPh": "Short intro, what you do best, and why you want to join…",
+        "cv": "CV / Resume",
+        "cvHint": "PDF or DOCX, up to 10 MB.",
+        "chooseFile": "Choose file",
+        "removeFile": "Remove",
+        "noFile": "No file selected"
+      },
+      "errors": {
+        "fullName": "Please enter first and last name.",
+        "email": "Enter a valid email.",
+        "message": "Message should be at least 10 characters.",
+        "letter": "Motivation letter should be at least 30 characters.",
+        "cv": "Please attach your CV.",
+        "tooManyRequests": "Too many requests. Please try again later."
+      },
+      "details": {
+        "title": "Contact details",
+        "phone": "Phone",
+        "email": "Email",
+        "office": "Address",
+        "phoneValue": "+381 63 469 538",
+        "emailValue": "info@precondesign.rs",
+        "officeValue": "Blagoja Parovica 1b, Niš, Serbia"
+      },
+      "success": {
+        "work": "Your message has been sent successfully. Thank you, we will get back to you soon.",
+        "career": "Your application has been sent successfully. Thank you, we will get back to you soon."
+      },
+      "states": {
+        "sending": "Sending your message...",
+        "sendingSub": "Please wait a moment.",
+        "errorTitle": "Something went wrong",
+        "errorDefault": "Your message could not be sent right now. Please try again.",
+        "backToForm": "Back to form"
+      }
+    },
+    "anim": {
+      "label": "Animation",
+      "names": [
+        "Structure",
+        "Reinforcement",
+        "Assembly",
+        "Drawing"
+      ]
+    },
+    "stamp": {
+      "stamp": [
+        "Project",
+        "Content",
+        "Sheet",
+        "Scale",
+        "Date",
+        "Location"
+      ],
+      "content": "Structural engineering and BIM"
+    }
   }
 }

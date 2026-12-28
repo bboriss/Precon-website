@@ -193,5 +193,238 @@
     "errorTitle": "Došlo je do greške",
     "errorDefault": "Vaša poruka trenutno nije mogla da bude poslata. Pokušajte ponovo.",
     "backToForm": "Nazad na formular"
+  },
+  "onepage": {
+    "nav": {
+      "about": "O nama",
+      "expertise": "Ekspertiza",
+      "services": "Usluge",
+      "process": "Kako radimo",
+      "partners": "Naši partneri",
+      "contact": "Kontakt"
+    },
+    "hero": {
+      "eyebrow": "PRECON Design, projektovanje konstrukcija i BIM iz Niša",
+      "title": "Vaš partner u gradnji",
+      "subtitle": "Hajde da gradimo zajedno",
+      "inquiry": "Pošaljite upit",
+      "seeServices": "Pogledajte usluge",
+      "scroll": "Skrolujte"
+    },
+    "stages": [
+      "Temelji",
+      "Stubovi i grede",
+      "Ploča i armatura"
+    ],
+    "stats": [
+      "Uspešni projekti",
+      "Detaljisanje armature (m²)",
+      "Zadovoljni klijenti"
+    ],
+    "about": {
+      "title": "O nama",
+      "p1": "PRECON Design je inženjerski biro sa sedištem u Nišu, fokusiran na projektovanje konstrukcija, detaljisanje armature i BIM podršku za međunarodne partnere.",
+      "p2": "Geografski smo odlično pozicionirani za saradnju sa evropskim timovima — brza komunikacija, jasni standardi i uredna dokumentacija tokom celog životnog ciklusa projekta.",
+      "p3": "Niš je univerzitetski grad sa jakom inženjerskom osnovom i stalnim prilivom mladih talenata, što omogućava stabilan rast tima i pouzdanu isporuku čak i u kratkim rokovima."
+    },
+    "mapAlt": "Mapa Evrope sa označenim Nišem",
+    "expertise": {
+      "title": "Ekspertiza",
+      "lead": "Projektovanje konstrukcija, proračuni i BIM podrška — od koncepta do isporuke, sa fokusom na jasnoću, brzinu i koordinaciju.",
+      "items": [
+        {
+          "title": "Prefabrikovane betonske konstrukcije",
+          "body": "Projektovanje prefabrikovanih elemenata (zidovi, ploče, grede, stubovi) uz BIM koordinaciju i detaljisanje armature, spojeva i montaže. Fokus: proizvodivost, tolerancije i brza montaža."
+        },
+        {
+          "title": "Armiranobetonske konstrukcije",
+          "body": "Projektovanje AB konstrukcija sa jasnim proračunima, racionalnim detaljima i pouzdanom dokumentacijom. Optimizacija preseka i armature uz koordinaciju sa ostalim strukama."
+        },
+        {
+          "title": "Čelične konstrukcije",
+          "body": "Razrada čeličnih sistema i spojeva, varijantna rešenja i interdisciplinarna koordinacija. Fokus: precizni detalji, izvodljivost i efikasna proizvodnja."
+        },
+        {
+          "title": "Prilagođena softverska rešenja",
+          "body": "Automatizacija i alati za inženjerske procese: AutoLISP za veću produktivnost u AutoCAD-u, C#/.NET dodaci i alati, kao i JavaScript rešenja (Node.js + web) za kontrolne table, kalkulatore i obradu fajlova."
+        }
+      ]
+    },
+    "services": {
+      "title": "Usluge",
+      "lead": "Pružamo usluge projektovanja konstrukcija, detaljisanja i BIM podrške za prefabrikovane betonske, armiranobetonske i čelične konstrukcije — sa fokusom na jasnoću, koordinaciju i dokumentaciju spremnu za proizvodnju.",
+      "items": [
+        {
+          "title": "Prefabrikovane betonske konstrukcije",
+          "lead": "Podrška kroz ceo proces razvoja prefabrikovanog sistema — od koncepta i koordinacije do modelovanja, detaljisanja i dokumentacije spremne za proizvodnju.",
+          "p1": "Radimo na projektovanju i razradi zidova, ploča, greda, stubova i drugih prefabrikovanih elemenata, sa posebnim fokusom na proizvodivost, tolerancije, transport i logiku montaže.",
+          "p2": "Cilj nije samo da se isporuči statičko rešenje, već da se pripremi jasna, koordinisana i praktična dokumentacija prilagođena realnoj proizvodnji i toku projekta."
+        },
+        {
+          "title": "Armiranobetonske konstrukcije",
+          "lead": "Razrada armiranobetonskih sistema sa fokusom na statičku logiku, detaljisanje armature, multidisciplinarnu koordinaciju i pouzdanu tehničku dokumentaciju.",
+          "p1": "Naš rad obuhvata statičke analize, tehničku razradu, planiranje armature i koordinaciju sa arhitekturom i MEP strukama kroz različite faze projekta.",
+          "p2": "Cilj nam je da pripremimo dokumentaciju koja je tehnički dosledna, pregledna i usklađena sa praktičnim zahtevima izvođenja na gradilištu."
+        },
+        {
+          "title": "Čelične konstrukcije",
+          "lead": "Razvoj čeličnih sistema od koncepta i koordinacije do detalja spojeva, radioničke dokumentacije i podrške tokom realizacije.",
+          "p1": "Radimo na čeličnim ramovima, sekundarnim elementima, logici spojeva i tehničkoj dokumentaciji sa snažnim fokusom na preciznost, izvodljivost i efikasnost proizvodnje.",
+          "p2": "Rezultat je koordinisan i praktičan paket dokumentacije koji podržava i razvoj projekta i dalje proizvodne procese."
+        }
+      ]
+    },
+    "process": {
+      "title": "Kako radimo",
+      "lead": "Naš način rada zasniva se na jasnoj tehničkoj komunikaciji, dobroj koordinaciji i dokumentaciji koja je upotrebljiva i za projektni tim i za proizvodnju.",
+      "items": [
+        {
+          "title": "Koncept i koordinacija",
+          "body": "U ranoj fazi analiziramo sistem, geometriju i ograničenja projekta kako bismo postavili jasan i efikasan pravac razvoja."
+        },
+        {
+          "title": "Modelovanje i razrada",
+          "body": "Konstrukciju razvijamo kroz BIM i tehničku razradu, sa fokusom na usklađenost elemenata, detalja i faza isporuke."
+        },
+        {
+          "title": "Dokumentacija za realizaciju",
+          "body": "Pripremamo crteže i tehničku dokumentaciju koji su jasni, praktični i usklađeni sa stvarnim potrebama proizvodnje i izvođenja."
+        },
+        {
+          "title": "BIM koordinacija",
+          "body": "Usklađujemo konstrukciju sa arhitekturom, instalacijama i fazama projekta kako bi razrada bila stabilna i pregledna."
+        },
+        {
+          "title": "Automatizacija i alati",
+          "body": "Koristimo interne alate i standardizovane tokove rada za brži rad, manje ručnih grešaka i lakšu kontrolu dokumentacije."
+        },
+        {
+          "title": "Efikasna isporuka",
+          "body": "Fokus je na jasnim, upotrebljivim i proizvodno orijentisanim isporukama koje ubrzavaju sledeće korake projekta."
+        }
+      ]
+    },
+    "software": {
+      "title": "Softveri koje koristimo",
+      "lead": "U radu koristimo proverene alate za modelovanje, koordinaciju, tehničku razradu i internu automatizaciju procesa."
+    },
+    "partners": "Naši partneri",
+    "contact": {
+      "title": "Imate projekat ili upit?",
+      "body": "Ako vam je potreban partner za projektovanje konstrukcija, BIM koordinaciju ili dokumentaciju spremnu za proizvodnju, javite nam se.",
+      "button": "Kontaktirajte nas",
+      "help": "Obično odgovaramo u roku od 1–2 radna dana.",
+      "details": {
+        "title": "Kontakt podaci",
+        "phone": "Telefon",
+        "email": "E-mail",
+        "office": "Adresa",
+        "phoneValue": "+381 63 469 538",
+        "emailValue": "info@precondesign.rs",
+        "officeValue": "Blagoja Parovića 1b, Niš, Srbija"
+      }
+    },
+    "footer": {
+      "tagline": "Projektovanje konstrukcija, tehnička dokumentacija i BIM modeli — jasno, brzo i koordinisano.",
+      "rights": "Sva prava zadržana.",
+      "languages": "Jezici",
+      "nav": "Navigacija"
+    },
+    "ui": {
+      "prev": "Prethodno",
+      "next": "Sledeće",
+      "close": "Zatvori",
+      "open": "Otvori crtež",
+      "drawings": "crteža",
+      "proto": "Ovo je prototip, pa se poruka još ne šalje. Na pravom sajtu forma šalje e-mail kao i do sada. Do tada pišite na info@precondesign.rs.",
+      "language": "Jezik",
+      "fab": "Hajde da sarađujemo",
+      "more": "Detalji usluge"
+    },
+    "map": {
+      "fromNis": "od Niša do glavnog grada",
+      "hint": "Pređite preko zemlje da vidite koliko je udaljena od Niša.",
+      "hintTouch": "Dodirnite zemlju da vidite koliko je udaljena od Niša."
+    },
+    "form": {
+      "title": "Kontakt",
+      "help": "Obično odgovaramo u roku od 1–2 radna dana.",
+      "close": "Zatvori",
+      "tabs": {
+        "work": "Hajde da sarađujemo",
+        "career": "Želite da postanete deo PRECON-a?"
+      },
+      "send": "Pošalji",
+      "note": "Slanjem ovog formulara saglasni ste da vas kontaktiramo putem e-maila.",
+      "work": {
+        "fullName": "Ime i prezime",
+        "fullNamePh": "Vaše ime i prezime",
+        "email": "E-mail",
+        "emailPh": "ime@kompanija.com",
+        "message": "Poruka",
+        "messagePh": "Recite nam više o projektu, rokovima i očekivanom obimu posla…"
+      },
+      "career": {
+        "fullName": "Ime i prezime",
+        "fullNamePh": "Vaše ime i prezime",
+        "email": "E-mail",
+        "emailPh": "ime@email.com",
+        "letter": "Motivaciono pismo",
+        "letterPh": "Kratko predstavljanje, vaše glavne veštine i zašto želite da se pridružite našem timu…",
+        "cv": "CV / biografija",
+        "cvHint": "PDF ili DOCX, do 10 MB.",
+        "chooseFile": "Izaberite fajl",
+        "removeFile": "Ukloni",
+        "noFile": "Nije izabran nijedan fajl"
+      },
+      "errors": {
+        "fullName": "Unesite ime i prezime.",
+        "email": "Unesite važeću e-mail adresu.",
+        "message": "Poruka treba da ima najmanje 10 karaktera.",
+        "letter": "Motivaciono pismo treba da ima najmanje 30 karaktera.",
+        "cv": "Priložite svoj CV.",
+        "tooManyRequests": "Previše zahteva. Pokušajte ponovo kasnije."
+      },
+      "details": {
+        "title": "Kontakt podaci",
+        "phone": "Telefon",
+        "email": "E-mail",
+        "office": "Adresa",
+        "phoneValue": "+381 63 469 538",
+        "emailValue": "info@precondesign.rs",
+        "officeValue": "Blagoja Parovića 1b, Niš, Srbija"
+      },
+      "success": {
+        "work": "Vaša poruka je uspešno poslata. Hvala vam, javićemo vam se uskoro.",
+        "career": "Vaša prijava je uspešno poslata. Hvala vam, javićemo vam se uskoro."
+      },
+      "states": {
+        "sending": "Slanje poruke...",
+        "sendingSub": "Sačekajte trenutak.",
+        "errorTitle": "Došlo je do greške",
+        "errorDefault": "Vaša poruka trenutno nije mogla da bude poslata. Pokušajte ponovo.",
+        "backToForm": "Nazad na formular"
+      }
+    },
+    "anim": {
+      "label": "Animacija",
+      "names": [
+        "Konstrukcija",
+        "Armatura",
+        "Montaža",
+        "Nacrt"
+      ]
+    },
+    "stamp": {
+      "stamp": [
+        "Projekat",
+        "Sadržaj",
+        "List",
+        "Razmera",
+        "Datum",
+        "Lokacija"
+      ],
+      "content": "Projektovanje konstrukcija i BIM"
+    }
   }
 }
