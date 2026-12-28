@@ -193,5 +193,238 @@
     "errorTitle": "Er is iets misgegaan",
     "errorDefault": "Je bericht kon op dit moment niet worden verzonden. Probeer het opnieuw.",
     "backToForm": "Terug naar formulier"
+  },
+  "onepage": {
+    "nav": {
+      "about": "Over ons",
+      "expertise": "Expertise",
+      "services": "Diensten",
+      "process": "Hoe wij werken",
+      "partners": "Onze partners",
+      "contact": "Contact"
+    },
+    "hero": {
+      "eyebrow": "PRECON Design, constructief ontwerp en BIM uit Niš",
+      "title": "Uw partner in de bouw",
+      "subtitle": "Laten we samen bouwen",
+      "inquiry": "Aanvraag sturen",
+      "seeServices": "Bekijk onze diensten",
+      "scroll": "Scroll"
+    },
+    "stages": [
+      "Funderingen",
+      "Kolommen en balken",
+      "Vloer en wapening"
+    ],
+    "stats": [
+      "Succesvolle projecten",
+      "Wapeningsdetaillering (m²)",
+      "Tevreden klanten"
+    ],
+    "about": {
+      "title": "Over ons",
+      "p1": "PRECON Design is een ingenieursbureau gevestigd in Niš (Servië), gericht op constructief ontwerp, wapeningsdetaillering en BIM-ondersteuning voor internationale partners.",
+      "p2": "Geografisch zijn wij goed gepositioneerd om samen te werken met Europese teams — met snelle communicatie, duidelijke standaarden en verzorgde documentatie gedurende de volledige projectcyclus.",
+      "p3": "Niš is een universiteitsstad met een sterke technische basis en een constante instroom van jong talent, wat zorgt voor stabiele teamgroei en betrouwbare levering, ook onder strakke planningen."
+    },
+    "mapAlt": "Kaart van Europa met Niš, Servië",
+    "expertise": {
+      "title": "Expertise",
+      "lead": "Constructief ontwerp, berekeningen en BIM-ondersteuning — van concept tot oplevering, met focus op duidelijkheid, snelheid en coördinatie.",
+      "items": [
+        {
+          "title": "Prefab betonconstructies",
+          "body": "Ontwerp van prefab elementen zoals wanden, vloeren, liggers en kolommen met BIM-coördinatie en detaillering van wapening, verbindingen en montage. Focus: produceerbaarheid, toleranties en snelle montage."
+        },
+        {
+          "title": "Gewapendbetonconstructies",
+          "body": "Constructief ontwerp in gewapend beton met heldere berekeningen, rationele detaillering en betrouwbare documentatie. Optimalisatie van doorsneden en wapening in afstemming met andere disciplines."
+        },
+        {
+          "title": "Staalconstructies",
+          "body": "Uitwerking van staalconstructies en verbindingen, oplossingsvarianten en interdisciplinaire coördinatie. Focus: nauwkeurige details, uitvoerbaarheid en efficiënte fabricage."
+        },
+        {
+          "title": "Softwareoplossingen op maat",
+          "body": "Automatisering en tools voor technische workflows: AutoLISP voor hogere productiviteit in AutoCAD, C#/.NET-plugins en utilities, en JavaScript-oplossingen (Node.js + web) voor dashboards, rekentools en bestandsverwerking."
+        }
+      ]
+    },
+    "services": {
+      "title": "Diensten",
+      "lead": "Wij bieden constructief ontwerp, detaillering en BIM-ondersteuning voor prefab beton-, gewapendbeton- en staalconstructies — met focus op duidelijkheid, coördinatie en productierijpe documentatie.",
+      "items": [
+        {
+          "title": "Prefab betonconstructies",
+          "lead": "Ondersteuning gedurende het volledige ontwikkelproces van een prefab systeem — van concept en coördinatie tot modellering, detaillering en productierijpe documentatie.",
+          "p1": "Wij werken aan het ontwerp en de uitwerking van wanden, vloeren, liggers, kolommen en andere prefab elementen, met bijzondere aandacht voor produceerbaarheid, toleranties, transport en montagelogica.",
+          "p2": "Het doel is niet alleen om een constructieve oplossing te leveren, maar om heldere, gecoördineerde en praktische documentatie op te stellen die aansluit op echte productie- en projectprocessen."
+        },
+        {
+          "title": "Gewapendbetonconstructies",
+          "lead": "Uitwerking van gewapendbetonsystemen met focus op constructieve logica, wapeningsdetaillering, multidisciplinaire coördinatie en betrouwbare technische documentatie.",
+          "p1": "Onze werkzaamheden omvatten constructieve analyse, technische uitwerking, wapeningsplanning en afstemming met architectuur en MEP-disciplines gedurende verschillende projectfasen.",
+          "p2": "Wij streven naar documentatie die technisch consistent, overzichtelijk en afgestemd is op de praktische eisen van de uitvoering op de bouwplaats."
+        },
+        {
+          "title": "Staalconstructies",
+          "lead": "Ontwikkeling van staalsystemen vanaf constructief concept en coördinatie tot verbindingsdetails, werkplaatstekeningen en ondersteuning tijdens de uitvoering.",
+          "p1": "Wij werken aan staalframes, secundaire onderdelen, verbindingslogica en technische documentatie met sterke focus op nauwkeurigheid, uitvoerbaarheid en fabricage-efficiëntie.",
+          "p2": "Het resultaat is een gecoördineerd en praktisch documentatiepakket dat zowel de ontwerpontwikkeling als de verdere productieprocessen ondersteunt."
+        }
+      ]
+    },
+    "process": {
+      "title": "Hoe wij werken",
+      "lead": "Onze werkwijze is gebaseerd op duidelijke technische communicatie, sterke coördinatie en documentatie die bruikbaar is voor zowel het ontwerpteam als de productie.",
+      "items": [
+        {
+          "title": "Concept en coördinatie",
+          "body": "In een vroege fase analyseren wij het systeem, de geometrie en de projectbeperkingen om een duidelijke en efficiënte ontwikkelingsrichting vast te leggen."
+        },
+        {
+          "title": "Modelleren en uitwerken",
+          "body": "Wij ontwikkelen de constructie via BIM en technische detaillering, met focus op samenhang tussen elementen, details en leveringsfasen."
+        },
+        {
+          "title": "Documentatie voor uitvoering",
+          "body": "Wij verzorgen tekeningen en technische documentatie die helder, praktisch en afgestemd zijn op de werkelijke productie- en uitvoeringsbehoeften."
+        },
+        {
+          "title": "BIM-coördinatie",
+          "body": "Wij stemmen constructie, architectuur, installaties en projectfasen op elkaar af zodat de uitwerking stabiel en overzichtelijk blijft."
+        },
+        {
+          "title": "Automatisering en tools",
+          "body": "Wij gebruiken interne tools en gestandaardiseerde workflows om sneller te werken, handmatige fouten te verminderen en documentatie beter te controleren."
+        },
+        {
+          "title": "Efficiënte oplevering",
+          "body": "De focus ligt op duidelijke, bruikbare en productiegerichte resultaten die de volgende projectstappen versnellen."
+        }
+      ]
+    },
+    "software": {
+      "title": "Software die wij gebruiken",
+      "lead": "Wij vertrouwen op bewezen tools voor modellering, coördinatie, technische uitwerking en interne procesautomatisering."
+    },
+    "partners": "Onze partners",
+    "contact": {
+      "title": "Heeft u een project of aanvraag?",
+      "body": "Heeft u een partner nodig voor constructief ontwerp, BIM-coördinatie of productierijpe documentatie, neem dan contact met ons op.",
+      "button": "Neem contact op",
+      "help": "Meestal reageren wij binnen 1–2 werkdagen.",
+      "details": {
+        "title": "Contactgegevens",
+        "phone": "Telefoon",
+        "email": "E-mail",
+        "office": "Adres",
+        "phoneValue": "+381 63 469 538",
+        "emailValue": "info@precondesign.rs",
+        "officeValue": "Blagoja Parovica 1b, Niš, Servië"
+      }
+    },
+    "footer": {
+      "tagline": "Constructief ontwerp, technische documentatie en BIM-modellen — helder, snel en gecoördineerd.",
+      "rights": "Alle rechten voorbehouden.",
+      "languages": "Talen",
+      "nav": "Navigatie"
+    },
+    "ui": {
+      "prev": "Vorige",
+      "next": "Volgende",
+      "close": "Sluiten",
+      "open": "Tekening openen",
+      "drawings": "tekeningen",
+      "proto": "Dit is een prototype, dus het bericht wordt nog niet verzonden. Op de echte site verstuurt het formulier zoals voorheen een e-mail. Schrijf tot dan naar info@precondesign.rs.",
+      "language": "Taal",
+      "fab": "Laten we samenwerken",
+      "more": "Bekijk dienst"
+    },
+    "map": {
+      "fromNis": "van Niš tot de hoofdstad",
+      "hint": "Ga met de muis over een land om de afstand tot Niš te zien.",
+      "hintTouch": "Tik op een land om de afstand tot Niš te zien."
+    },
+    "form": {
+      "title": "Contact",
+      "help": "Meestal reageren wij binnen 1–2 werkdagen.",
+      "close": "Sluiten",
+      "tabs": {
+        "work": "Laten we samenwerken",
+        "career": "Wil je deel uitmaken van PRECON?"
+      },
+      "send": "Verzenden",
+      "note": "Door dit formulier te verzenden ga je ermee akkoord dat wij per e-mail contact met je opnemen.",
+      "work": {
+        "fullName": "Volledige naam",
+        "fullNamePh": "Uw volledige naam",
+        "email": "E-mail",
+        "emailPh": "naam@bedrijf.com",
+        "message": "Bericht",
+        "messagePh": "Vertel ons iets over uw project, planning en verwachte scope…"
+      },
+      "career": {
+        "fullName": "Volledige naam",
+        "fullNamePh": "Uw volledige naam",
+        "email": "E-mail",
+        "emailPh": "naam@email.com",
+        "letter": "Motivatiebrief",
+        "letterPh": "Korte introductie, waar je in uitblinkt en waarom je bij ons wilt komen werken…",
+        "cv": "CV",
+        "cvHint": "PDF of DOCX, tot 10 MB.",
+        "chooseFile": "Bestand kiezen",
+        "removeFile": "Verwijderen",
+        "noFile": "Geen bestand geselecteerd"
+      },
+      "errors": {
+        "fullName": "Voer uw voor- en achternaam in.",
+        "email": "Voer een geldig e-mailadres in.",
+        "message": "Het bericht moet minimaal 10 tekens bevatten.",
+        "letter": "De motivatiebrief moet minimaal 30 tekens bevatten.",
+        "cv": "Voeg uw cv toe.",
+        "tooManyRequests": "Te veel verzoeken. Probeer het later opnieuw."
+      },
+      "details": {
+        "title": "Contactgegevens",
+        "phone": "Telefoon",
+        "email": "E-mail",
+        "office": "Adres",
+        "phoneValue": "+381 63 469 538",
+        "emailValue": "info@precondesign.rs",
+        "officeValue": "Blagoja Parovica 1b, Niš, Servië"
+      },
+      "success": {
+        "work": "Je bericht is succesvol verzonden. Bedankt, we nemen snel contact met je op.",
+        "career": "Je sollicitatie is succesvol verzonden. Bedankt, we nemen snel contact met je op."
+      },
+      "states": {
+        "sending": "Je bericht wordt verzonden...",
+        "sendingSub": "Even geduld alstublieft.",
+        "errorTitle": "Er is iets misgegaan",
+        "errorDefault": "Je bericht kon op dit moment niet worden verzonden. Probeer het opnieuw.",
+        "backToForm": "Terug naar formulier"
+      }
+    },
+    "anim": {
+      "label": "Animatie",
+      "names": [
+        "Constructie",
+        "Wapening",
+        "Montage",
+        "Tekening"
+      ]
+    },
+    "stamp": {
+      "stamp": [
+        "Project",
+        "Inhoud",
+        "Blad",
+        "Schaal",
+        "Datum",
+        "Locatie"
+      ],
+      "content": "Constructief ontwerp en BIM"
+    }
   }
 }

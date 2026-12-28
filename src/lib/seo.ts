@@ -2,12 +2,29 @@ import type { Metadata } from "next";
 import { defaultLocale, locales, type Locale } from "@/i18n/locales";
 
 export const SITE_NAME = "PRECON Design";
+/**
+ * Kanonski domen sajta.
+ * Live sajt preusmerava precondesign.rs -> www.precondesign.rs, pa canonical,
+ * hreflang i sitemap MORAJU da pokazuju na www verziju. Ranije su pokazivali na
+ * domen bez www (koji radi redirect), pa Google nije imao nijednu "čistu" stranu
+ * za indeksiranje. Ako se ikad promeni primarni domen na hostingu, promeni samo
+ * NEXT_PUBLIC_SITE_URL.
+ */
 export const SITE_URL = (
-  process.env.NEXT_PUBLIC_SITE_URL || "https://precondesign.rs"
+  process.env.NEXT_PUBLIC_SITE_URL || "https://www.precondesign.rs"
 ).replace(/\/$/, "");
 
+export const OG_IMAGE = "/og-image.jpg";
+export const BRAND_ALIASES = [
+  "PRECON",
+  "Precon Design",
+  "PRECON Design d.o.o.",
+  "Precon Design Niš",
+  "precondesign"
+];
+
 export const LINKEDIN_URL =
-  "https://www.linkedin.com/company/precondesign/posts/?feedView=all";
+  "https://www.linkedin.com/company/precondesign/";
 
 export type SeoPage = "home" | "about" | "services" | "contact";
 
@@ -264,10 +281,13 @@ export function pageMetadata(locale: Locale, page: SeoPage, pathname = ""): Meta
       url,
       siteName: SITE_NAME,
       locale: current.ogLocale,
+      alternateLocale: locales
+        .filter((l) => l !== locale)
+        .map((l) => seoByLocale[l].ogLocale),
       type: "website",
       images: [
         {
-          url: absoluteUrl("/og-image.png"),
+          url: absoluteUrl(OG_IMAGE),
           width: 1200,
           height: 630,
           alt: `${SITE_NAME} — structural engineering and BIM support`
@@ -278,33 +298,97 @@ export function pageMetadata(locale: Locale, page: SeoPage, pathname = ""): Meta
       card: "summary_large_image",
       title: seo.title,
       description: seo.description,
-      images: [absoluteUrl("/og-image.png")]
+      images: [absoluteUrl(OG_IMAGE)]
     }
   };
 }
 
+const ORG_ID = `${SITE_URL}/#organization`;
+const WEBSITE_ID = `${SITE_URL}/#website`;
+
+/**
+ * Jedan @graph sa Organization + WebSite + LocalBusiness podacima.
+ * WebSite.name + alternateName pomažu Google-u da prikaže "PRECON Design"
+ * kao ime sajta u rezultatima i da poveže pretragu "precon design" sa domenom.
+ */
 export function organizationJsonLd(locale: Locale) {
   const homeSeo = seoByLocale[locale].pages.home;
 
   return {
     "@context": "https://schema.org",
-    "@type": "EngineeringService",
-    name: SITE_NAME,
-    legalName: "PRECON Design d.o.o.",
-    url: absoluteUrl(localizedPath(locale)),
-    logo: absoluteUrl("/Logo2.png"),
-    image: absoluteUrl("/og-image.png"),
-    description: homeSeo.description,
-    email: "info@precondesign.rs",
-    telephone: "+38163469538",
-    areaServed: ["Serbia", "Europe"],
-    address: {
-      "@type": "PostalAddress",
-      streetAddress: "Blagoja Parovica 1b",
-      addressLocality: "Niš",
-      addressCountry: "RS"
-    },
-    sameAs: [LINKEDIN_URL]
+    "@graph": [
+      {
+        "@type": ["Organization", "EngineeringService"],
+        "@id": ORG_ID,
+        name: SITE_NAME,
+        alternateName: BRAND_ALIASES,
+        legalName: "PRECON Design d.o.o.",
+        url: SITE_URL,
+        logo: {
+          "@type": "ImageObject",
+          url: absoluteUrl("/Logo2.png")
+        },
+        image: absoluteUrl(OG_IMAGE),
+        description: homeSeo.description,
+        email: "info@precondesign.rs",
+        telephone: "+381 63 469 538",
+        priceRange: "€€",
+        areaServed: [
+          { "@type": "Country", name: "Serbia" },
+          { "@type": "Country", name: "Netherlands" },
+          { "@type": "Country", name: "Germany" },
+          { "@type": "Continent", name: "Europe" }
+        ],
+        knowsAbout: [
+          "Structural engineering",
+          "Precast concrete",
+          "Reinforced concrete",
+          "Steel structures",
+          "Reinforcement detailing",
+          "BIM"
+        ],
+        knowsLanguage: ["sr", "en", "de", "nl"],
+        address: {
+          "@type": "PostalAddress",
+          streetAddress: "Blagoja Parovića 1b",
+          addressLocality: "Niš",
+          addressCountry: "RS"
+        },
+        contactPoint: {
+          "@type": "ContactPoint",
+          contactType: "sales",
+          email: "info@precondesign.rs",
+          telephone: "+381 63 469 538",
+          availableLanguage: ["Serbian", "English", "German", "Dutch"]
+        },
+        sameAs: [LINKEDIN_URL]
+      },
+      {
+        "@type": "WebSite",
+        "@id": WEBSITE_ID,
+        name: SITE_NAME,
+        alternateName: BRAND_ALIASES,
+        url: SITE_URL,
+        inLanguage: locale,
+        publisher: { "@id": ORG_ID }
+      }
+    ]
+  };
+}
+
+export function breadcrumbJsonLd(
+  locale: Locale,
+  items: Array<{ name: string; path: string }>
+) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: items.map((it, index) => ({
+      "@type": "ListItem",
+      position: index + 1,
+      name: it.name,
+      item: absoluteUrl(localizedPath(locale, it.path))
+    }))
   };
 }
 
@@ -328,11 +412,8 @@ export function servicesJsonLd(locale: Locale) {
       item: {
         "@type": "Service",
         name,
-        provider: {
-          "@type": "Organization",
-          name: SITE_NAME,
-          url: absoluteUrl(localizedPath(locale))
-        }
+        provider: { "@id": ORG_ID },
+        areaServed: "Europe"
       }
     }))
   };
