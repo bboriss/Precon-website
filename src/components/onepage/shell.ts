@@ -24,7 +24,7 @@ export const SHELL = `
   </div>
   <span class="bar" aria-hidden="true"></span>
 </header>
-<div class="mmenu" id="mmenu" aria-hidden="true">
+<div class="mmenu" id="mmenu" aria-hidden="true" data-lenis-prevent>
   <nav class="mm-l" aria-label="Sekcije">
     <a href="#about"><small>A-01</small><span data-i="nav.about">O nama</span></a>
     <a href="#expertise"><small>A-02</small><span data-i="nav.expertise">Ekspertiza</span></a>
@@ -217,12 +217,12 @@ export const SHELL = `
 
 <nav class="rail2" id="rail2" aria-label="Sekcije"></nav>
 <button class="totop" id="totop" type="button" aria-label="Na vrh"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M9 15V3M4 8l5-5 5 5" fill="none" stroke="currentColor" stroke-width="1.7"/></svg></button>
-<div class="dz" id="dz"><button type="button" id="dz-b" aria-expanded="false"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 4h7M12 4h2M2 12h2M7 12h7" stroke="currentColor" stroke-width="1.5"/><circle cx="10.5" cy="4" r="1.6" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="5.5" cy="12" r="1.6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>Dizajn</button><div class="dz-p" id="dz-p"></div></div>
+<div class="dz" id="dz"><button type="button" id="dz-b" aria-expanded="false"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 4h7M12 4h2M2 12h2M7 12h7" stroke="currentColor" stroke-width="1.5"/><circle cx="10.5" cy="4" r="1.6" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="5.5" cy="12" r="1.6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>Dizajn</button><div class="dz-p" id="dz-p" data-lenis-prevent></div></div>
 <div class="el-prev" id="el-prev" aria-hidden="true"></div>
 <div class="fab hide" id="fab"><span class="tt" data-i="ui.fab">Hajde da sarađujemo</span><button type="button" data-open-form aria-label="Kontakt"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6.5h18v11H3zM3.5 7l8.5 6.5L20.5 7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></button></div>
 
 <div class="md" id="md" role="dialog" aria-modal="true" aria-labelledby="md-t">
-  <div class="md-box">
+  <div class="md-box" data-lenis-prevent>
     <div class="md-info">
       <div><h2 id="md-t" data-i="form.title">Kontakt</h2><p style="margin-top:10px" data-i="form.help"></p></div>
       <a class="loc" href="https://www.openstreetmap.org/?mlat=43.324709&amp;mlon=21.913458#map=18/43.324709/21.913458" aria-label="OpenStreetMap">
@@ -249,7 +249,7 @@ export const SHELL = `
   </div>
 </div>
 
-<div class="lb" id="lb" role="dialog" aria-modal="true" aria-labelledby="lb-t">
+<div class="lb" id="lb" data-lenis-prevent role="dialog" aria-modal="true" aria-labelledby="lb-t">
   <div class="lb-top"><div><b id="lb-t"></b><span id="lb-n"></span></div><button id="lb-x" data-i="ui.close">Zatvori</button></div>
   <div class="lb-stage"><img id="lb-img" alt=""><button class="lb-nav p" id="lb-p" aria-label="Prethodno">←</button><button class="lb-nav n" id="lb-nn" aria-label="Sledeće">→</button></div>
 </div>
