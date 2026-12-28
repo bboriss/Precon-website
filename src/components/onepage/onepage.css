@@ -255,7 +255,8 @@ html.thlt .hud{box-shadow:0 10px 30px rgba(0,0,0,.08)}
 .lgm li{display:flex;align-items:center}.lgm img{display:block;height:var(--h,40px);width:auto;opacity:.92;transition:opacity .3s,transform .4s cubic-bezier(.16,1,.3,1)}
 .lgm li:hover img{opacity:1;transform:scale(1.06)}
 .lgm .lgo{color:#d4d8de;font-size:21px}.lgm .lgo img{height:36px;width:auto}
-#software{padding-top:0}
+#software{padding-top:0;padding-bottom:clamp(24px,3vw,40px)}
+#process{padding-top:clamp(64px,7vw,96px)}
 .lgt{margin-top:28px;display:grid;grid-template-columns:repeat(auto-fill,minmax(168px,1fr));gap:12px}
 .lt,.lgc li{border-radius:16px;background:var(--paper);display:grid;place-items:center;padding:18px 20px}
 .lt{height:110px;transition:transform .45s cubic-bezier(.16,1,.3,1),box-shadow .45s}.lt:hover{transform:translateY(-5px);box-shadow:0 20px 36px -20px rgba(0,0,0,.7)}
