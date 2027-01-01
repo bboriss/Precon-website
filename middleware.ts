@@ -4,7 +4,7 @@ import {locales, defaultLocale} from "./src/i18n/locales";
 export default createMiddleware({
   locales,
   defaultLocale,
-  localePrefix: "always",
+  localePrefix: "as-needed",
   localeDetection: false
 });
 

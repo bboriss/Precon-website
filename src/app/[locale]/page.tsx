@@ -4,7 +4,7 @@ import { getMessages, setRequestLocale } from "next-intl/server";
 
 import OnePage from "@/components/onepage/OnePage";
 import { isLocale } from "@/i18n/locales";
-import { pageMetadata } from "@/lib/seo";
+import { pageMetadata, pathsFor } from "@/lib/seo";
 
 type PageProps = { params: Promise<{ locale: string }> };
 
@@ -24,5 +24,5 @@ export default async function Page({ params }: PageProps) {
   const messages = (await getMessages()) as Record<string, unknown>;
   const t = messages.onepage as Record<string, unknown>;
 
-  return <OnePage locale={locale} t={t} />;
+  return <OnePage locale={locale} t={t} page="home" paths={pathsFor("home")} />;
 }

@@ -13,7 +13,9 @@ export function start(T, L){
 {
 const LANGS=[['sr','Srpski'],['en','English'],['de','Deutsch'],['nl','Nederlands']];
 const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
-const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+const $=s=>document.querySelector(s)||document.createElement('div'), $$=s=>[...document.querySelectorAll(s)];
+const has=s=>!!document.querySelector(s);
+const PATHS=(()=>{try{return JSON.parse(document.getElementById('op').dataset.paths||'{}')}catch(e){return{}}})();
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const get=(o,p)=>p.split('.').reduce((a,k)=>a&&a[k],o);
 const IMG={expertise:['precast','concrete','steel','code'],services:['precast','concrete','steel']};
@@ -88,9 +90,9 @@ function render(){
   $$('[data-ph]').forEach(el=>el.placeholder=get(t,el.dataset.ph)||'');
   $('#lang-cur').textContent=L.toUpperCase();
   $('#lang-btn').setAttribute('aria-label',t.ui.language);
-  $('#lang-list').innerHTML=LANGS.map(([c,n])=>`<li><a href="/${c}" hreflang="${c}" data-l="${c}" lang="${c}" aria-current="${c===L}">${n}</a></li>`).join('');
+  $('#lang-list').innerHTML=LANGS.map(([c,n])=>`<li><a href="${PATHS[c]||'/'+c}" hreflang="${c}" data-l="${c}" lang="${c}" aria-current="${c===L}">${n}</a></li>`).join('');
   $('#h1').innerHTML=t.hero.title.split(' ').map((w,i)=>`<span class="w"><span style="animation-delay:${.08*i+.1}s">${esc(w)}</span></span>`).join(' ');
-  $('#ft-langs').innerHTML=LANGS.map(([c,n])=>`<li><a href="/${c}" hreflang="${c}" data-l="${c}" lang="${c}">${n}</a></li>`).join('');
+  $('#ft-langs').innerHTML=LANGS.map(([c,n])=>`<li><a href="${PATHS[c]||'/'+c}" hreflang="${c}" data-l="${c}" lang="${c}">${n}</a></li>`).join('');
   $('#stats').innerHTML=STATS.map((s,i)=>`<div><b><em class="cnt" data-v="${s[0]}" style="font-style:normal">${fmt(s[0])}</em>+${s[1]?`<small>${s[1]}</small>`:''}</b><span>${esc(t.stats[i])}</span></div>`).join('');
   renderExp();
   $('#tabs').innerHTML=t.services.items.map((it,i)=>`<button role="tab" id="tab${i}" aria-selected="${i===tab}" aria-controls="sheet" data-tab="${i}">${esc(it.title)}</button>`).join('');
@@ -129,7 +131,7 @@ function renderProc(){
 function renderLogos(){
   [[$('#lg-p'),PARTNERS,30],[$('#lg-s'),softList(),30]].forEach(([el,list,d])=>{el.className='lgm';const li=list.map(logoLI).join('');el.innerHTML=`<div class="mq" style="--d:${d}s"><ul>${li}</ul><ul aria-hidden="true">${li}</ul></div>`});
 }
-function renderRail(){const t=T[L];$('#rail2').innerHTML=SECS.slice(1,6).map(id=>`<a href="#${id}" data-sec="${id}"><span>${esc(id==='partners'?t.partners:t.nav[id])}</span><i></i></a>`).join('')}
+function renderRail(){const t=T[L];$('#rail2').innerHTML=SECS.slice(1,6).filter(id=>has('#'+id)).map(id=>`<a href="#${id}" data-sec="${id}"><span>${esc(id==='partners'?t.partners:t.nav[id])}</span><i></i></a>`).join('')}
 
 // ---------- panel Dizajn ----------
 const FONT_CSS={'Geist':'Geist:wght@300..700','Inter Tight':'Inter+Tight:wght@300..700','Manrope':'Manrope:wght@300..800','Plus Jakarta Sans':'Plus+Jakarta+Sans:wght@300..800','DM Sans':'DM+Sans:wght@300..700','IBM Plex Sans':'IBM+Plex+Sans:wght@300;400;500;600;700','Space Grotesk':'Space+Grotesk:wght@300..700','Sora':'Sora:wght@300..700'};
@@ -233,7 +235,7 @@ let lenis=null;
 function smoothOn(){if(lenis||!window.Lenis||RM||!P.smooth)return;lenis=new Lenis({lerp:.09,smoothWheel:true});window.__lenis=lenis;if(window.ScrollTrigger){lenis.on('scroll',ScrollTrigger.update);gsap.ticker.add(lenisRaf);gsap.ticker.lagSmoothing(0)}else{const f=t=>{lenis&&lenis.raf(t);requestAnimationFrame(f)};requestAnimationFrame(f)}}
 function lenisRaf(t){lenis&&lenis.raf(t*1000)}
 function smoothOff(){if(!lenis)return;lenis.destroy();lenis=null;window.__lenis=null;window.gsap&&gsap.ticker.remove(lenisRaf)}
-document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(a&&window.__closeMenu&&document.documentElement.classList.contains('mm-open'))window.__closeMenu();if(!a||!lenis)return;const id=a.getAttribute('href');if(id.length<2)return;const el=document.querySelector(id);if(!el)return;e.preventDefault();lenis.scrollTo(el,{offset:-70,duration:1.4})},true);
+document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"],a[data-sec]');if(a&&window.__closeMenu&&document.documentElement.classList.contains('mm-open'))window.__closeMenu();if(!a)return;const id=a.dataset.sec?'#'+a.dataset.sec:a.getAttribute('href');if(id.length<2)return;const el=document.querySelector(id);if(!el)return;e.preventDefault();if(id==='#hero'){lenis?lenis.scrollTo(0,{duration:1.4}):scrollTo({top:0,behavior:'smooth'});return}lenis?lenis.scrollTo(el,{offset:-70,duration:1.4}):el.scrollIntoView({behavior:'smooth'})},true);
 function onProp(k){
   if(k==='smooth'){P.smooth?smoothOn():smoothOff()}
   if(k==='glow')gDraw();
@@ -965,7 +967,7 @@ drawBg();
 $('#yr').textContent=new Date().getFullYear();
 const hasGsap=!!(window.gsap&&window.ScrollTrigger);
 if(hasGsap&&!RM)document.documentElement.classList.add('anim');
-initModel();initMap();
+if(has('#model'))initModel();if(has('#map'))initMap();
 
 const introEl=$('#intro');
 if(P.intro&&!RM){document.documentElement.classList.add('intro-on');setTimeout(()=>{introEl.classList.add('out');document.documentElement.classList.remove('intro-on');setTimeout(()=>introEl.remove(),950)},1500)}else introEl.remove();
@@ -973,16 +975,17 @@ if(hasGsap){
   gsap.registerPlugin(ScrollTrigger);
   smoothOn();
   if(!RM){
-    gsap.to('#stm span',{opacity:1,stagger:.06,ease:'none',scrollTrigger:{trigger:'#statement',start:'top 78%',end:'bottom 42%',scrub:true}});
-    ScrollTrigger.create({trigger:'#services',start:'top 70%',once:true,onEnter:plotMain});
+    if(has('#statement'))gsap.to('#stm span',{opacity:1,stagger:.06,ease:'none',scrollTrigger:{trigger:'#statement',start:'top 78%',end:'bottom 42%',scrub:true}});
+    if(has('#services'))ScrollTrigger.create({trigger:'#services',start:'top 70%',once:true,onEnter:plotMain});
   }else{$$('#stm span').forEach(s=>s.style.opacity=1)}
   ready=true;bindDynamic();
   if(!RM){
     ScrollTrigger.batch('.rv',{start:'top 88%',onEnter:els=>gsap.to(els,{opacity:1,y:0,duration:.9,stagger:.08,ease:'power3.out',overwrite:true})});
     gsap.to('.bar',{scaleX:1,ease:'none',scrollTrigger:{start:0,end:'max',scrub:true}});
   }
-  $$('section[id]').forEach(sec=>ScrollTrigger.create({trigger:sec,start:'top 45%',end:'bottom 45%',onToggle:self=>{if(self.isActive){setCur(sec.id);$$('.links a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+sec.id));$$('#rail2 a').forEach(a=>a.classList.toggle('on',a.dataset.sec===sec.id))}}}));
+  $$('section[id]').forEach(sec=>ScrollTrigger.create({trigger:sec,start:'top 45%',end:'bottom 45%',onToggle:self=>{if(self.isActive){setCur(sec.id);$$('.links a').forEach(a=>a.classList.toggle('on',(a.dataset.sec||a.getAttribute('href').slice(1))===sec.id));$$('#rail2 a').forEach(a=>a.classList.toggle('on',a.dataset.sec===sec.id))}}}));
   setTimeout(countUp,P.intro&&!RM?1500:0);
+  if(location.hash.length>1){const h=document.getElementById(location.hash.slice(1));if(h)setTimeout(()=>{lenis?lenis.scrollTo(h,{offset:-70,immediate:true}):h.scrollIntoView();ScrollTrigger.refresh()},P.intro&&!RM?1600:120)}
 }else{
   $$('#steps li').forEach(li=>li.classList.add('on'));
 }

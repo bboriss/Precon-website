@@ -59,7 +59,7 @@ export const seoByLocale: Record<Locale, LocaleSeo> = {
         ]
       },
       about: {
-        title: "Who We Are | PRECON Design",
+        title: "About us | PRECON Design",
         description:
           "Learn more about PRECON Design, an engineering office based in Niš, Serbia, supporting international partners with structural design, detailing and BIM coordination.",
         keywords: [
@@ -71,7 +71,7 @@ export const seoByLocale: Record<Locale, LocaleSeo> = {
         ]
       },
       services: {
-        title: "Services | Precast, Concrete, Steel & BIM Support | PRECON Design",
+        title: "Services | PRECON Design",
         description:
           "Explore PRECON Design services for precast concrete, reinforced concrete and steel structures, including modeling, calculations, detailing and production-ready documentation.",
         keywords: [
@@ -108,7 +108,7 @@ export const seoByLocale: Record<Locale, LocaleSeo> = {
         ]
       },
       about: {
-        title: "Ko smo mi | PRECON Design",
+        title: "O nama | PRECON Design",
         description:
           "Saznajte više o PRECON Design timu iz Niša, koji međunarodnim partnerima pruža podršku u projektovanju konstrukcija, detaljisanju i BIM koordinaciji.",
         keywords: [
@@ -120,7 +120,7 @@ export const seoByLocale: Record<Locale, LocaleSeo> = {
         ]
       },
       services: {
-        title: "Usluge | Prefabrikovani beton, AB, čelik i BIM | PRECON Design",
+        title: "Usluge | PRECON Design",
         description:
           "Pogledajte usluge PRECON Design tima za prefabrikovane betonske, armiranobetonske i čelične konstrukcije: modelovanje, proračuni, detaljisanje i dokumentacija za proizvodnju.",
         keywords: [
@@ -157,7 +157,7 @@ export const seoByLocale: Record<Locale, LocaleSeo> = {
         ]
       },
       about: {
-        title: "Wer wir sind | PRECON Design",
+        title: "Über uns | PRECON Design",
         description:
           "Erfahren Sie mehr über PRECON Design, ein Ingenieurbüro aus Niš, Serbien, das internationale Partner bei Tragwerksplanung, Detaillierung und BIM-Koordination unterstützt.",
         keywords: [
@@ -169,7 +169,7 @@ export const seoByLocale: Record<Locale, LocaleSeo> = {
         ]
       },
       services: {
-        title: "Leistungen | Fertigteilbeton, Stahlbeton, Stahl & BIM | PRECON Design",
+        title: "Leistungen | PRECON Design",
         description:
           "Entdecken Sie die Leistungen von PRECON Design für Fertigteilbeton-, Stahlbeton- und Stahlkonstruktionen: Modellierung, Berechnung, Detaillierung und produktionsgerechte Dokumentation.",
         keywords: [
@@ -206,7 +206,7 @@ export const seoByLocale: Record<Locale, LocaleSeo> = {
         ]
       },
       about: {
-        title: "Wie wij zijn | PRECON Design",
+        title: "Over ons | PRECON Design",
         description:
           "Lees meer over PRECON Design, een ingenieursbureau uit Niš, Servië, dat internationale partners ondersteunt met constructief ontwerp, detaillering en BIM-coördinatie.",
         keywords: [
@@ -218,7 +218,7 @@ export const seoByLocale: Record<Locale, LocaleSeo> = {
         ]
       },
       services: {
-        title: "Diensten | Prefab beton, gewapend beton, staal & BIM | PRECON Design",
+        title: "Diensten | PRECON Design",
         description:
           "Bekijk de diensten van PRECON Design voor prefab beton-, gewapendbeton- en staalconstructies: modellering, berekeningen, detaillering en productierijpe documentatie.",
         keywords: [
@@ -244,27 +244,52 @@ export function absoluteUrl(path = "/") {
   return `${SITE_URL}${normalizedPath}`;
 }
 
-export function localizedPath(locale: Locale, pathname = "") {
-  const cleanPath = pathname === "/" ? "" : pathname.replace(/^\//, "");
-  return `/${locale}${cleanPath ? `/${cleanPath}` : ""}`;
+/** Slug podstranice na svakom jeziku (početna je prazan string). */
+export const PAGE_SLUGS: Record<Exclude<SeoPage, "home">, Record<Locale, string>> = {
+  about: { sr: "o-nama", en: "about", de: "ueber-uns", nl: "over-ons" },
+  services: { sr: "usluge", en: "services", de: "leistungen", nl: "diensten" },
+  contact: { sr: "kontakt", en: "contact", de: "kontakt", nl: "contact" }
+};
+
+export function pageFromSlug(locale: Locale, slug: string): SeoPage | null {
+  for (const [page, slugs] of Object.entries(PAGE_SLUGS)) {
+    if (slugs[locale] === slug) return page as SeoPage;
+  }
+  return null;
 }
 
-export function alternatesFor(pathname = "") {
+/**
+ * Putanja stranice. Engleski (podrazumevani jezik) nema prefiks, pa je
+ * početna baš https://www.precondesign.rs/ — tu Google čita naziv sajta.
+ */
+export function localizedPath(locale: Locale, page: SeoPage = "home") {
+  const slug = page === "home" ? "" : PAGE_SLUGS[page][locale];
+  const prefix = locale === defaultLocale ? "" : `/${locale}`;
+  const path = `${prefix}${slug ? `/${slug}` : ""}`;
+  return path || "/";
+}
+
+export function alternatesFor(page: SeoPage = "home") {
   const languages: Record<string, string> = {};
 
   for (const locale of locales) {
-    languages[locale] = absoluteUrl(localizedPath(locale, pathname));
+    languages[locale] = absoluteUrl(localizedPath(locale, page));
   }
 
-  languages["x-default"] = absoluteUrl(localizedPath(defaultLocale, pathname));
+  languages["x-default"] = absoluteUrl(localizedPath(defaultLocale, page));
 
   return languages;
 }
 
-export function pageMetadata(locale: Locale, page: SeoPage, pathname = ""): Metadata {
+/** Adrese iste stranice na svim jezicima, za jezički meni. */
+export function pathsFor(page: SeoPage = "home") {
+  return Object.fromEntries(locales.map((l) => [l, localizedPath(l, page)])) as Record<Locale, string>;
+}
+
+export function pageMetadata(locale: Locale, page: SeoPage): Metadata {
   const current = seoByLocale[locale];
   const seo = current.pages[page];
-  const path = localizedPath(locale, pathname);
+  const path = localizedPath(locale, page);
   const url = absoluteUrl(path);
 
   return {
@@ -273,7 +298,7 @@ export function pageMetadata(locale: Locale, page: SeoPage, pathname = ""): Meta
     keywords: seo.keywords,
     alternates: {
       canonical: url,
-      languages: alternatesFor(pathname)
+      languages: alternatesFor(page)
     },
     openGraph: {
       title: seo.title,
@@ -368,7 +393,7 @@ export function organizationJsonLd(locale: Locale) {
         "@id": WEBSITE_ID,
         name: SITE_NAME,
         alternateName: BRAND_ALIASES,
-        url: SITE_URL,
+        url: `${SITE_URL}/`,
         inLanguage: locale,
         publisher: { "@id": ORG_ID }
       }
@@ -378,7 +403,7 @@ export function organizationJsonLd(locale: Locale) {
 
 export function breadcrumbJsonLd(
   locale: Locale,
-  items: Array<{ name: string; path: string }>
+  items: Array<{ name: string; page: SeoPage }>
 ) {
   return {
     "@context": "https://schema.org",
@@ -387,7 +412,7 @@ export function breadcrumbJsonLd(
       "@type": "ListItem",
       position: index + 1,
       name: it.name,
-      item: absoluteUrl(localizedPath(locale, it.path))
+      item: absoluteUrl(localizedPath(locale, it.page))
     }))
   };
 }

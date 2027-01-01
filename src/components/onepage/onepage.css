@@ -371,3 +371,6 @@ input,textarea,select,button{font-family:inherit}
 .dz{display:none!important}
 /* ako JavaScript ne krene, uvodna animacija se sama skloni */
 .intro{animation:introFail .01s 3.2s forwards}@keyframes introFail{to{visibility:hidden;opacity:0}}
+/* podstranice (O nama, Usluge, Kontakt): prva sekcija malo niže zbog fiksnog menija */
+#op:not([data-page="home"]) section.sec:first-of-type{padding-top:calc(clamp(96px,11vw,150px) + 48px)}
+#op[data-page="contact"] #contact{min-height:calc(100svh - 120px)}
